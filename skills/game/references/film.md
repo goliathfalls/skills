@@ -1,5 +1,20 @@
 # film: checking with computer players and frames
 
+**A computer player that wins proves that the rules hold, and nothing about control or clarity.** It knows where everything is and reacts at once. All of them won every hunt while the first person to play could not hang still and did not know what to do after the giant fell. Use two more kinds of player for that:
+
+| Player | What it lacks | What it finds |
+| --- | --- | --- |
+| Late hands, `tests/person.ts` | Quick reactions, a steady aim | Controls that only a machine can use |
+| Screen reader, `scripts/follow.mjs` and `tests/way.test.ts` | Every rule. It reads the words and pointers on the screen | Goals that do not say what to do or where |
+
+The screen reader found these within an hour, and every other test was green: a banner that never went away and hid the goal, a way in that nobody could walk into, a goal that went back to "Strike the guardian" after the choice at the heart, a label hidden under a box.
+
+```sh
+node <skill>/scripts/follow.mjs 4199 /tmp/follow "seed=5&map=0" take 700 0
+```
+
+It skips the fight and plays from the fall on. It writes what the screen said and when to `log.txt`. Look for a line that stays for a long time. It cannot see the picture, so it is harder on an old build than a person would be.
+
 Tests say whether the rules hold. Film shows whether a person could see what happens. Several faults passed every test and were only found by looking at frames one by one.
 
 ## Computer players
