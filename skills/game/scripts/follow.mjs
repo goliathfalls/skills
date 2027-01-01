@@ -2,7 +2,7 @@
 // the screen, 0.3 seconds late. It starts where the giant falls and tries to get to the next land.
 // Run it in the game's folder, with a built copy served on <port>:
 //   node follow.mjs <port> <out folder> [query] [take|spare] [most seconds] [pictures a second]
-//   node follow.mjs 4199 /tmp/follow "seed=5&map=0" take 300 0
+//   node follow.mjs 4199 /tmp/follow "seed=5&map=0" take 700 0
 import { mkdirSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 

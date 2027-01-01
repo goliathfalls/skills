@@ -10,7 +10,7 @@
 The screen reader found these within an hour, and every other test was green: a banner that never went away and hid the goal, a way in that nobody could walk into, a goal that went back to "Strike the guardian" after the choice at the heart, a label hidden under a box.
 
 ```sh
-node <skill>/scripts/follow.mjs 4199 /tmp/follow "seed=5&map=0" take 300 0
+node <skill>/scripts/follow.mjs 4199 /tmp/follow "seed=5&map=0" take 700 0
 ```
 
 It skips the fight and plays from the fall on. It writes what the screen said and when to `log.txt`. Look for a line that stays for a long time. It cannot see the picture, so it is harder on an old build than a person would be.
